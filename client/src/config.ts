@@ -7,116 +7,115 @@ import imgAbstract3 from "@assets/generated_images/fluid_abstract_shapes_orange_
 // For safety in the prompt context, I will assume the paths above will be valid after generation.
 
 export const CONFIG = {
-  name: "Chaymae Harrach",
-  role: "HR Specialist & I/O Psychology",
-  intro: "Applying psychological insights to enhance organizational dynamics and employee well-being.",
+  name: "L'aid Dahou",
+  role: "Industrial Maintenance Engineer",
+  intro: "Expert in industrial maintenance, instrumentation, and electromechanical systems with extensive experience in production line installation and maintenance planning.",
 
-  // Re-purposing "projects" as key focus areas or highlighted achievements for an HR portfolio
+  // Key focus areas in industrial maintenance
   projects: [
     {
       id: 1,
-      title: "Talent Acquisition",
-      description: "Strategic sourcing and recruitment for global tech leaders.",
+      title: "Industrial Maintenance",
+      description: "Preventive and corrective maintenance planning for industrial equipment and machinery.",
       image: imgAbstract1, 
       video: "",
-      category: "Recruitment"
+      category: "Maintenance"
     },
     {
       id: 2,
-      title: "Employee Relations",
-      description: "Fostering a positive work culture through psychological insights.",
+      title: "Instrumentation",
+      description: "Installation and maintenance of industrial instrumentation systems.",
       image: imgAbstract3,
       video: "",
-      category: "Culture"
+      category: "Technical"
     },
     {
       id: 3,
-      title: "Performance Mgmt",
-      description: "Data-driven approaches to employee development and evaluation.",
+      title: "Production Lines",
+      description: "Installation of new production lines and factory startup operations.",
       image: imgAbstract2,
       video: "",
-      category: "Strategy"
+      category: "Installation"
     }
   ],
 
   experience: [
     {
-      company: "Oracle",
-      role: "HR Intern",
-      period: "Mar 2025 – Present",
-      description: "Contributing to HR operations and strategic initiatives in a global tech environment. Casablanca-Settat, Morocco."
+      company: "Food Manufacturing Company",
+      role: "Electromechanical Technician",
+      period: "Sep 2023 – Present",
+      description: "Maintenance and operation of industrial equipment. Installation of new production lines and factory startup. Organized, planned and supervised maintenance work. Developed preventive and corrective maintenance schedules for various equipment, materials and machines. Boumerdès, Algeria."
     },
     {
-      company: "Al Akhawayn University",
-      role: "Human Resources Intern",
-      period: "Jun 2024 – Jul 2024",
-      description: "Participated in HR development projects and staff performance evaluations. Gained practical experience in HR field operations."
+      company: "Université Hassiba Ben Bouali, Chlef",
+      role: "Temporary University Professor",
+      period: "Sep 2019 – Present",
+      description: "Teaching industrial maintenance and related technical subjects at the university level. Chlef, Algeria."
     },
     {
-      company: "CO BUSINESS COB",
-      role: "Digital Marketing Intern",
-      period: "May 2023",
-      description: "Gained insights into digital strategies and corporate communication."
+      company: "Plastafric",
+      role: "Maintenance Technician",
+      period: "Jun 2016 – Present",
+      description: "Industrial maintenance operations and equipment troubleshooting. Blida, Algeria."
     },
     {
-      company: "La Puerta Azul",
-      role: "Hotel Receptionist",
-      period: "May 2022",
-      description: "Managed front-desk operations and guest relations in Chefchaouen."
+      company: "Teloise",
+      role: "Industrial Electrician",
+      period: "Sep 2014 – Aug 2015",
+      description: "Industrial electrical maintenance and troubleshooting. Chlef, Algeria."
+    },
+    {
+      company: "FAB",
+      role: "Electrical Technician",
+      period: "Sep 2013 – Aug 2014",
+      description: "Electrical maintenance and installation work. Chlef, Algeria."
     }
   ],
 
   education: [
     {
-      institution: "Mohammed V University in Rabat",
-      degree: "Master's degree, Strategic Human Resources Management",
-      period: "Oct 2023 – Oct 2025"
-    },
-    {
-      institution: "Université Hassan II de Casablanca",
-      degree: "Bachelor's degree, Entrepreneurship",
-      period: "Sep 2022 – Jun 2023"
-    },
-    {
-      institution: "BTS Chefchaouen",
-      degree: "Brevet de technicien supérieure, Tourism management",
-      period: "Oct 2020 – Jul 2022"
+      institution: "Institut de Maintenance et Sécurité Industrielle d'Oran",
+      degree: "State Engineering Degree, Industrial Maintenance and Instrumentation",
+      period: "2007 – 2013"
     }
   ],
 
   skills: [
-    "Staffing Services",
-    "Human Resources (HR)",
-    "Talent Sourcing",
-    "I/O Psychology",
-    "Employee Relations",
-    "Performance Management"
+    "Industrial Maintenance",
+    "Industrial Electricity",
+    "Instrumentation",
+    "Electromechanical Systems",
+    "Microsoft Office",
+    "Customer Service",
+    "Microsoft Excel",
+    "Production Line Installation",
+    "Maintenance Planning"
   ],
 
   contact: {
-    email: "harrach.chaymae@example.com", // Placeholder as email wasn't explicitly in PDF header besides linkedin
-    linkedin: "https://www.linkedin.com/in/harrach-chaymae",
-    location: "Casablanca, Morocco"
+    email: "laid.dahou@example.com", // Placeholder - update with actual email if available
+    linkedin: "https://www.linkedin.com/in/l-aid-dahou-5698b6178",
+    location: "Ouad Sly, Algeria"
   },
   
-  // Editorial Slider Content - Philosophy/Approach
+  // Editorial Slider Content - Expertise Areas
   editorial: [
     {
       id: 1,
-      title: "Human Capital",
-      description: "Strategic management of the organization's most valuable asset.",
+      title: "Industrial Maintenance",
+      description: "Expertise in preventive and corrective maintenance of industrial equipment and machinery.",
       image: imgAbstract1
     },
     {
       id: 2,
-      title: "Psychology at Work",
-      description: "Using I/O psychology to improve workplace dynamics.",
+      title: "Instrumentation Systems",
+      description: "Specialized knowledge in installation and maintenance of industrial instrumentation.",
       image: imgAbstract3
     },
     {
       id: 3,
-      title: "Organizational Culture",
-      description: "Building resilient and inclusive corporate environments.",
+      title: "Production Optimization",
+      description: "Experience in production line installation and factory startup operations.",
       image: imgAbstract2
     }
   ]

@@ -25,10 +25,11 @@ function ExperienceItem({ job }: { job: any }) {
   
   // Get translation key based on company name
   const getCompanyKey = (company: string) => {
-    if (company.toLowerCase().includes("oracle")) return "oracle";
-    if (company.toLowerCase().includes("akhawayn")) return "akhawayn";
-    if (company.toLowerCase().includes("business") || company.toLowerCase().includes("cob")) return "cobusiness";
-    if (company.toLowerCase().includes("puerta")) return "puerta";
+    if (company.toLowerCase().includes("food") || company.toLowerCase().includes("manufacturing")) return "food";
+    if (company.toLowerCase().includes("université") || company.toLowerCase().includes("university") || company.toLowerCase().includes("hassiba")) return "university";
+    if (company.toLowerCase().includes("plastafric")) return "plastafric";
+    if (company.toLowerCase().includes("teloise")) return "teloise";
+    if (company.toLowerCase().includes("fab")) return "fab";
     return "";
   };
   

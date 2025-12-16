@@ -25,12 +25,15 @@ export default function About() {
           {CONFIG.skills.map((skill, i) => {
             const skillKey = skill.toLowerCase().replace(/[^a-z0-9]/g, '');
             const translationKey = 
-              skillKey.includes('staffing') ? 'staffing' :
-              skillKey.includes('humanresources') || skillKey.includes('hr') ? 'hr' :
-              skillKey.includes('talent') ? 'talent' :
-              skillKey.includes('psychology') ? 'psychology' :
-              skillKey.includes('relations') ? 'relations' :
-              skillKey.includes('performance') ? 'performance' : '';
+              skillKey.includes('maintenance') ? 'maintenance' :
+              skillKey.includes('electricity') || skillKey.includes('electrique') ? 'electricity' :
+              skillKey.includes('instrumentation') ? 'instrumentation' :
+              skillKey.includes('electromechanical') || skillKey.includes('electromecanique') ? 'electromechanical' :
+              skillKey.includes('office') ? 'office' :
+              skillKey.includes('customer') || skillKey.includes('client') ? 'customer' :
+              skillKey.includes('excel') ? 'excel' :
+              skillKey.includes('installation') ? 'installation' :
+              skillKey.includes('planning') || skillKey.includes('planification') ? 'planning' : '';
             return (
               <span key={i} className="px-4 py-2 border border-white/10 rounded-full text-sm text-text-tertiary hover:border-accent hover:text-accent transition-colors cursor-default">
                 {translationKey ? t(`skills.${translationKey}`) : skill}
